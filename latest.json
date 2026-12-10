@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "tag": "v15.24",
-  "versionName": "2.8.5-ysp15.24",
-  "versionCode": 200800704,
+  "tag": "v15.25",
+  "versionName": "2.8.5-ysp15.25",
+  "versionCode": 200800705,
   "packageName": "com.vesaa.mytv",
   "minSdk": 21,
   "abis": [
@@ -10,14 +10,14 @@
     "armeabi-v7a"
   ],
   "signingSha256": "45babac49d4602aaca5822629f4c3a05bdbd1fab6f42d2d578111640d8678270",
-  "publishedAt": "2026-12-09T22:51:52Z",
+  "publishedAt": "2026-12-10T02:04:30Z",
   "apk": {
-    "name": "vstv-2.8.5-ysp15.24.apk",
-    "size": 9518246,
-    "sha256": "7c6e43c6b9b7b07456273db7c96fda4639af8a81098006daaf1058da61603d19",
+    "name": "vstv-2.8.5-ysp15.25.apk",
+    "size": 9526438,
+    "sha256": "6c05d3244e7437d7efc599e5cd25a15aefd4edda73cd37488c384487f377c56a",
     "urls": [
-      "https://cdn.jsdelivr.net/gh/fanghengxuan/vstv-ysp-releases@main/apk/vstv-2.8.5-ysp15.24.apk",
-      "https://raw.githubusercontent.com/fanghengxuan/vstv-ysp-releases/main/apk/vstv-2.8.5-ysp15.24.apk"
+      "https://cdn.jsdelivr.net/gh/fanghengxuan/vstv-ysp-releases@main/apk/vstv-2.8.5-ysp15.25.apk",
+      "https://raw.githubusercontent.com/fanghengxuan/vstv-ysp-releases/main/apk/vstv-2.8.5-ysp15.25.apk"
     ]
   }
 }
