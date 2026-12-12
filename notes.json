@@ -2,6 +2,12 @@
   "schema": 1,
   "versions": [
     {
+      "versionCode": 200800711,
+      "tag": "v15.31",
+      "versionName": "2.8.5-ysp15.31",
+      "notes": "本次更新：\n- 修复新疆卫视无法播放\n- 更新 6 个频道的源标识，提升可用性"
+    },
+    {
       "versionCode": 200800710,
       "tag": "v15.30",
       "versionName": "2.8.5-ysp15.30",
