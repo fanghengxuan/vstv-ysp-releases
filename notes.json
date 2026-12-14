@@ -2,6 +2,12 @@
   "schema": 1,
   "versions": [
     {
+      "versionCode": 200800717,
+      "tag": "v15.37",
+      "versionName": "2.8.5-ysp15.37",
+      "notes": ""
+    },
+    {
       "versionCode": 200800716,
       "tag": "v15.36",
       "versionName": "2.8.5-ysp15.36",
