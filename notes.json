@@ -2,6 +2,12 @@
   "schema": 1,
   "versions": [
     {
+      "versionCode": 200800901,
+      "tag": "v15.43.1",
+      "versionName": "2.8.8-ysp15.43.1",
+      "notes": "本次更新：\n- 同步 VsTV 2.8.8 基线，修复回看进度异常（item109）\n- EPG 自愈与完整性保护，无上游数据频道归 N/A\n- 跨零点回看节目单自动补齐（R1 APPLY）；修复构建脚本校验"
+    },
+    {
       "versionCode": 200800722,
       "tag": "v15.42",
       "versionName": "2.8.5-ysp15.42",
