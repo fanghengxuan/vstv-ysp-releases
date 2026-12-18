@@ -2,6 +2,12 @@
   "schema": 1,
   "versions": [
     {
+      "versionCode": 200800902,
+      "tag": "v15.43.2",
+      "versionName": "2.8.8-ysp15.43.2",
+      "notes": "本次更新：\n- 非新闻频道零点空档兜底补齐，修复 R1 分瓣孤儿尾条（CCTV6 斯大林格勒下）\n- 每天首次打开 App 自动刷新节目单（item115）\n- 修复跨零点滚动丢最老一天派生行与首启 EPG 竞态"
+    },
+    {
       "versionCode": 200800901,
       "tag": "v15.43.1",
       "versionName": "2.8.8-ysp15.43.1",
